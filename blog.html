@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+
+    /*Create and Link a Stylesheet*/
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    /*Define the HTML Structure*/
+    <header>
+        <h1>My Web Design & Development Blog</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="blog" class="blog-container">
+            <article>
+                <h2>Understanding Flexbox</h2>
+                <p>Flexbox is a one-dimensional layout method for laying out items in rows or columns.</p>
+                <p>It makes it incredibly easy to align and distribute space among items in a container, even when their size is unknown.</p>
+            </article>
+
+            <article>
+                <h2>The Power of Semantic HTML</h2>
+                <p>Semantic HTML introduces meaning to the web page rather than just presentation.</p>
+                <p>Tags like header, article, and footer help screen readers and search engines better understand the structure of your content.</p>
+            </article>
+        </section>
+
+        /*Structure the Contact Form*/
+        <section id="contact" class="contact-section">
+            <h2>Contact Me</h2>
+            <form action="#" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject">
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bachir Niang - Student ID: bacnia1464</p>
+    </footer>
+
+</body>
+</html>
